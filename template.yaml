@@ -15,7 +15,7 @@ Metadata:
       - logs
       - ocapi
     HomePageUrl: https://coralogix.com
-    SemanticVersion: 1.0.0
+    SemanticVersion: 1.0.1
     SourceCodeUrl: "https://github.com/coralogix/coralogix-ocapi-sam"
   AWS::CloudFormation::Interface:
     ParameterGroups:
@@ -180,7 +180,7 @@ Resources:
       Description: Send logs from Open Commerce Search order API to Coralogix.
       CodeUri: ocapi/
       Handler: app.lambda_handler
-      Runtime: python3.9
+      Runtime: python3.13
       Architectures:
         - Ref: FunctionArchitecture
       MemorySize:
